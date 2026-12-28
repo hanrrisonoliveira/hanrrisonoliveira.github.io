@@ -14,7 +14,7 @@ Todo o conteúdo do `index.html` vem do currículo. Para atualizar:
 
 - **Números** (seção stats): atributos `data-count` e `data-suffix`.
 - **Cases**: ao publicar projetos de automação, adicione o link do repositório em `.project__links`.
-- **Currículo**: o botão "Baixar currículo" aponta para `curriculo.pdf` na raiz.
+- **Currículo**: o botão "Baixar currículo" aponta para `Hanrrison_Oliveira - QA.pdf` na raiz.
 
 ## Publicar (grátis)
 - **GitHub Pages**: suba para um repositório e ative em *Settings → Pages*.
